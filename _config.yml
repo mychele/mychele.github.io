@@ -86,46 +86,166 @@ jekyll-mentions:
 # Exclude list
 exclude: [README.md, Gemfile, Gemfile.lock, node_modules, gulpfile.js, package.json, _site, src, vendor, CNAME, LICENSE, Rakefile, assets/img/film-photos, deadlines/CHANGES.md, polese.io-Coverage*.xlsx, _reviews]
 
-# Sitemap: list pages and the PDFs the site links to; keep unlinked files,
-# the standalone HTML pages and old CVs out of it (they stay reachable by URL)
+# Sitemap: PDFs are listed unless they are below (files no page links to:
+# old CVs, internal slides, unpublished copies). They stay reachable by URL.
 defaults:
-  - scope:
-      path: "assets/pdf"
-    values:
-      sitemap: false
   - scope:
       path: "assets/html"
     values:
       sitemap: false
   - scope:
-      path: "assets/pdf/channel.pdf"
+      path: "assets/pdf/2017_chiariotti_learning_methods.pdf"
     values:
-      sitemap: true
+      sitemap: false
   - scope:
-      path: "assets/pdf/dissertation.pdf"
+      path: "assets/pdf/2017_dallacia_iswcs.pdf"
     values:
-      sitemap: true
+      sitemap: false
   - scope:
-      path: "assets/pdf/eece-5698-syllabus.pdf"
+      path: "assets/pdf/2017_gentil_gc.pdf"
     values:
-      sitemap: true
+      sitemap: false
   - scope:
-      path: "assets/pdf/gesture.pdf"
+      path: "assets/pdf/2017_lovisotto_cell.pdf"
     values:
-      sitemap: true
+      sitemap: false
   - scope:
-      path: "assets/pdf/hipster.pdf"
+      path: "assets/pdf/2017_polese_internet.pdf"
     values:
-      sitemap: true
+      sitemap: false
   - scope:
-      path: "assets/pdf/ns-3-osc-proposal.pdf"
+      path: "assets/pdf/2017_polese_itender.pdf"
     values:
-      sitemap: true
+      sitemap: false
   - scope:
-      path: "assets/pdf/polese-cv-2026-07.pdf"
+      path: "assets/pdf/2017_polese_mmnets.pdf"
     values:
-      sitemap: true
+      sitemap: false
   - scope:
-      path: "assets/pdf/wsn_olivotto_polese.pdf"
+      path: "assets/pdf/2018_dallacia_iot.pdf"
     values:
-      sitemap: true
+      sitemap: false
+  - scope:
+      path: "assets/pdf/2018_mezzavilla_psc.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/2019_menegheelo_iot.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/2019_polese_ita.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/2019_xia_iauv.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/2019_zheng_dyspan.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/2019_zugno_wgnb.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/b5gs_iab.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/carrier_aggregation_ns3.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/channel_mmwave_spawc.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/comst_beam_nr.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/comst_ns3_mmwave.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/iab_ns3.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/iab_path_globecom.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/icnc_network_coding.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/itu-open.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/jsac-dual-connectivity-unipd.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/learning_edge.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/milliproxy_asilomar.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/ns3_2018.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/polese-cv-2023-10-01.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/polese-cv-2026.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/polese_tcp.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/poster_hit_brains_meet_enterprises_digital_meeting.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/poster_jsac.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/poster_mptcp.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/poster_ns3.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/poster_udine.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/tcp_magazine.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/tcp_mptcp_infocom.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/wineslab-meeting.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/xtcp.pdf"
+    values:
+      sitemap: false

@@ -16,7 +16,7 @@ comments: false
 	<li><p>2026: We organized the <a href="https://open6g.us/ai" target="_blank">Open6G+AI Workshop</a> at Northeastern, with workshops, tutorials, and a hackathon.</p></li>
 	<li><p>2026: New grant - Northeastern PI on SpectraNet (National Spectrum Consortium / OUSD R&amp;E), on RAN-as-a-sensor spectrum sharing.</p></li>
 	<li><p>2026: Papers at IEEE INFOCOM, ACM WiSec, IEEE DySPAN, IEEE NetSoft, ICCCN, IEEE VTC-Spring, and INFOCOM Workshops.</p></li>
-	<li><p>10/2025: dApps presented at the O-RAN ALLIANCE all-members meeting; the nGRG research report on dApps is <a href="https://tinyurl.com/oran-dapps-report" target="_blank">published</a>.</p></li>
+	<li><p>10/2025: dApps presented at the O-RAN ALLIANCE all-members meeting (<a href="/assets/pdf/NEU.AO-2025.10.17-TSC-I-real-time-observability-programmability-v01.pdf" target="_blank">slides</a>); the nGRG research report on dApps is <a href="https://tinyurl.com/oran-dapps-report" target="_blank">published</a>.</p></li>
 	<li><p>11/2025: Best Paper Award at CNSM 2024 and Best Short Paper Award at IEEE VNC 2024.</p></li>
 	<li><p>05/2025: Press on the completion of the O-RAN ALLIANCE project on <a href="https://www.lightreading.com/open-ran/o-ran-alliance-boasts-of-digital-twins" target="_blank">digital twins</a>. News comments on <a href="https://www.cnn.com/2025/05/09/us/can-dept-of-transportation-and-sean-duffy-fix-air-traffic-control-system" target="_blank">CNN</a> and <a href="https://www.axios.com/local/boston/2025/04/14/carplay-android-auto-dead-zones-wifi-interference" target="_blank">Axios</a>.</p></li>
 	<li><p>2025: New grants - PI on NSF POSE Phase II CROSSComm and NSF Open Spectrum.</p></li>

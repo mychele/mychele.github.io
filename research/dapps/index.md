@@ -15,7 +15,7 @@ We introduced dApps in 2022 and have since built open implementations on OpenAir
 ## Standardization
 
 * I am editor and rapporteur for the O-RAN ALLIANCE next Generation Research Group (nGRG) research item on dApps. The nGRG research report on dApps is [available here](https://tinyurl.com/oran-dapps-report).
-* dApps were presented at the O-RAN ALLIANCE all-members meeting in October 2025.
+* dApps were presented at the O-RAN ALLIANCE all-members meeting in October 2025: [O-RAN as the Architecture for Real-time Observability and Programmability for the AI-driven RAN](/assets/pdf/NEU.AO-2025.10.17-TSC-I-real-time-observability-programmability-v01.pdf), a joint contribution with NVIDIA, Reliance Jio, Mavenir, MITRE, and others.
 
 ## Code
 

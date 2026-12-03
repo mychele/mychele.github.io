@@ -153,7 +153,7 @@ Visit my profile on Google Scholar for the most updated list: <a href="https://s
   <span class="pub-meta"><b>J21</b> · F. Gomez-Cuba, T. Zugno, J. Kim, **M. Polese**, S. Bahk, M. Zorzi · IEEE Transactions on Wireless Communications, vol. 21, no. 2, pp. 1288-1303, Feb 2022</span>
 
 * <span class="pub-title">Machine Learning at the Edge: A Data-Driven Architecture with Applications to 5G Cellular Networks</span>
-  <span class="pub-meta"><b>J20</b> · **M. Polese**, R. Jana, V. Kounev, K. Zhang, S. Deb, and M. Zorzi · IEEE Transactions on Mobile Computing, vol. 20, no. 12, pp. 3367-3382, Dec 2021, **151 citations**</span>
+  <span class="pub-meta"><b>J20</b> · **M. Polese**, R. Jana, V. Kounev, K. Zhang, S. Deb, and M. Zorzi · IEEE Transactions on Mobile Computing, vol. 20, no. 12, pp. 3367-3382, Dec 2021, **151 citations** · [PDF](/assets/pdf/icnc-zorzi.pdf)</span>
 
 * <span class="pub-title">Accuracy vs. Complexity for mmWave Ray-Tracing: A Full Stack Perspective</span>
   <span class="pub-meta"><b>J19</b> · M. Lecci, P. Testolina, **M. Polese**, M. Giordani, and M. Zorzi · IEEE Transactions on Wireless Communications, vol. 20, no. 12, pp. 7826-7841, Dec 2021</span>
@@ -381,7 +381,7 @@ Visit my profile on Google Scholar for the most updated list: <a href="https://s
   <span class="pub-meta"><b>C47</b> · L. Bonati, **M. Polese**, S. D'Oro, S. Basagni, T. Melodia · Proc. of European Wireless 2022, Dresden, Germany, September 2022</span>
 
 * <span class="pub-title">OpenRAN Gym: An Open Toolbox for Data Collection and Experimentation with AI in O-RAN</span>
-  <span class="pub-meta"><b>C46</b> · L. Bonati, **M. Polese**, S. D'Oro, S. Basagni, T. Melodia · Proc. of IEEE WCNC Workshop on Open RAN Architecture for 5G Evolution and 6G, Austin, TX, USA, April 2022</span>
+  <span class="pub-meta"><b>C46</b> · L. Bonati, **M. Polese**, S. D'Oro, S. Basagni, T. Melodia · Proc. of IEEE WCNC Workshop on Open RAN Architecture for 5G Evolution and 6G, Austin, TX, USA, April 2022 · [Slides](/assets/pdf/lsn-polese-o-ran.pdf)</span>
 
 * <span class="pub-title">OrchestRAN: Network Automation through Orchestrated Intelligence in the Open RAN</span>
   <span class="pub-meta"><b>C45</b> · S. D'Oro, L. Bonati, **M. Polese**, T. Melodia · Proc. of IEEE INFOCOM, May 2022, **161 citations**</span>
@@ -402,7 +402,7 @@ Visit my profile on Google Scholar for the most updated list: <a href="https://s
   <span class="pub-meta"><b>C40</b> · F. Gomez-Cuba, T. Zugno, J. Kim, **M. Polese**, S. Bahk, M. Zorzi · Proc. of MedComNet, June 2021</span>
 
 * <span class="pub-title">Extending the ns-3 QUIC Module</span>
-  <span class="pub-meta"><b>C39</b> · U. Paro, F. Chiariotti, A. Deshpande, **M. Polese**, A. Zanella, M. Zorzi · Proc. of ACM MSWIM, Alicante, Spain, 2020</span>
+  <span class="pub-meta"><b>C39</b> · U. Paro, F. Chiariotti, A. Deshpande, **M. Polese**, A. Zanella, M. Zorzi · Proc. of ACM MSWIM, Alicante, Spain, 2020 · [PDF](/assets/pdf/mswim-2020-quic.pdf)</span>
 
 * <span class="pub-title">An Experimental mmWave Channel Model for UAV-to-UAV Communications</span>
   <span class="pub-meta"><b>C38</b> · **M. Polese**, L. Bertizzolo, L. Bonati, A. Gosain, and T. Melodia · Proc. of ACM mmNets, London, UK, Sep. 2020</span>
@@ -450,7 +450,7 @@ Visit my profile on Google Scholar for the most updated list: <a href="https://s
   <span class="pub-meta"><b>C24</b> · T. Zugno, **M. Polese**, M. Lecci, and M. Zorzi · WNGW 2019, Florence, Italy, 2019</span>
 
 * <span class="pub-title">A QUIC Implementation for ns-3</span>
-  <span class="pub-meta"><b>C23</b> · A. De Biasio, F. Chiariotti, **M. Polese**, A. Zanella, M. Zorzi · WNS3 2019, Firenze, Italy. **Best Paper Award**</span>
+  <span class="pub-meta"><b>C23</b> · A. De Biasio, F. Chiariotti, **M. Polese**, A. Zanella, M. Zorzi · WNS3 2019, Firenze, Italy. **Best Paper Award** · [Slides](/assets/pdf/QUIC-ns3.pdf)</span>
 
 * <span class="pub-title">Implementation of Reference Public Safety Scenarios in ns-3</span>
   <span class="pub-meta"><b>C22</b> · **M. Polese**, T. Zugno, M. Zorzi · WNS3 2019, Firenze, Italy</span>
@@ -468,13 +468,13 @@ Visit my profile on Google Scholar for the most updated list: <a href="https://s
   <span class="pub-meta"><b>C18</b> · **M. Polese**, M. Giordani, A. Roy, D. Castor, and M. Zorzi · IEEE GLOBECOM, Dec 2018</span>
 
 * <span class="pub-title">End-to-End Simulation of Integrated Access and Backhaul at mmWaves</span>
-  <span class="pub-meta"><b>C17</b> · **M. Polese**, M. Giordani, A. Roy, S. Goyal, D. Castor, and M. Zorzi · IEEE CAMAD, September 2018</span>
+  <span class="pub-meta"><b>C17</b> · **M. Polese**, M. Giordani, A. Roy, S. Goyal, D. Castor, and M. Zorzi · IEEE CAMAD, September 2018 · [Slides](/assets/pdf/camad_v1.pdf)</span>
 
 * <span class="pub-title">Initial Access Frameworks for 3GPP NR at mmWave Frequencies</span>
   <span class="pub-meta"><b>C16</b> · M. Giordani, **M. Polese**, A. Roy, D. Castor, M. Zorzi · IEEE MedHocNet, 2018</span>
 
 * <span class="pub-title">Impact of Channel Models on the End-to-End Performance of mmWave Cellular Networks</span>
-  <span class="pub-meta"><b>C15</b> · **M. Polese**, M. Zorzi · IEEE SPAWC, 2018</span>
+  <span class="pub-meta"><b>C15</b> · **M. Polese**, M. Zorzi · IEEE SPAWC, 2018 · [Poster](/assets/pdf/spawc_v1.pdf)</span>
 
 * <span class="pub-title">Integration of Carrier Aggregation and Dual Connectivity for the ns-3 mmWave Module</span>
   <span class="pub-meta"><b>C14</b> · T. Zugno, **M. Polese**, M. Zorzi · WNS3 2018</span>
@@ -483,37 +483,37 @@ Visit my profile on Google Scholar for the most updated list: <a href="https://s
   <span class="pub-meta"><b>C13</b> · M. Drago, T. Azzino, **M. Polese**, C. Stefanovic, M. Zorzi · IEEE ICNC, March 2018</span>
 
 * <span class="pub-title">mmWaves for Future Public Safety Communications</span>
-  <span class="pub-meta"><b>C12</b> · **M. Polese**, M. Mezzavilla, S. Rangan, C. Kessler, M. Zorzi · I-TENDER, co-located with CoNEXT 2017</span>
+  <span class="pub-meta"><b>C12</b> · **M. Polese**, M. Mezzavilla, S. Rangan, C. Kessler, M. Zorzi · I-TENDER, co-located with CoNEXT 2017 · [PDF](/assets/pdf/itender.pdf)</span>
 
 * <span class="pub-title">milliProxy: a TCP Proxy Architecture for 5G mmWave Cellular Systems</span>
   <span class="pub-meta"><b>C11</b> · **M. Polese**, M. Mezzavilla, M. Zhang, J. Zhu, S. Rangan, S. Panwar, M. Zorzi · 51st Asilomar Conference, 2017</span>
 
 * <span class="pub-title">A Deep Neural Network Approach for Customized Prediction of Mobile Devices Discharging Time</span>
-  <span class="pub-meta"><b>C10</b> · M. Gentil, A. Galeazzi, F. Chiariotti, **M. Polese**, A. Zanella, M. Zorzi · IEEE GLOBECOM, 2017</span>
+  <span class="pub-meta"><b>C10</b> · M. Gentil, A. Galeazzi, F. Chiariotti, **M. Polese**, A. Zanella, M. Zorzi · IEEE GLOBECOM, 2017 · [Poster](/assets/pdf/poster_location_battery.pdf)</span>
 
 * <span class="pub-title">Mobility Management for TCP in mmWave Networks</span>
-  <span class="pub-meta"><b>C9</b> · **M. Polese**, M. Mezzavilla, S. Rangan, M. Zorzi · ACM mmNets, 2017</span>
+  <span class="pub-meta"><b>C9</b> · **M. Polese**, M. Mezzavilla, S. Rangan, M. Zorzi · ACM mmNets, 2017 · [PDF](/assets/pdf/mmnets_pdf.pdf)</span>
 
 * <span class="pub-title">Mobility-aware Handover Strategies in Smart Cities</span>
-  <span class="pub-meta"><b>C8</b> · M. Dalla Cia, F. Mason, D. Peron, F. Chiariotti, **M. Polese**, T. Mahmoodi, M. Zorzi, A. Zanella · ISWCS, Bologna, Italy, 2017</span>
+  <span class="pub-meta"><b>C8</b> · M. Dalla Cia, F. Mason, D. Peron, F. Chiariotti, **M. Polese**, T. Mahmoodi, M. Zorzi, A. Zanella · ISWCS, Bologna, Italy, 2017 · [PDF](/assets/pdf/ISWCS_mobility.pdf)</span>
 
 * <span class="pub-title">X-TCP: A Cross Layer Approach for TCP Uplink Flows in mmWave Networks</span>
-  <span class="pub-meta"><b>C7</b> · T. Azzino, M. Drago, **M. Polese**, A. Zanella, M. Zorzi · MED-HOC-NET, 2017</span>
+  <span class="pub-meta"><b>C7</b> · T. Azzino, M. Drago, **M. Polese**, A. Zanella, M. Zorzi · MED-HOC-NET, 2017 · [PDF](/assets/pdf/x-tcp_medhoc.pdf)</span>
 
 * <span class="pub-title">ns-3 Implementation of the 3GPP MIMO Channel Model for Frequency Spectrum above 6 GHz</span>
-  <span class="pub-meta"><b>C6</b> · M. Zhang, **M. Polese**, M. Mezzavilla, S. Rangan, M. Zorzi · Workshop on ns-3, 2017</span>
+  <span class="pub-meta"><b>C6</b> · M. Zhang, **M. Polese**, M. Mezzavilla, S. Rangan, M. Zorzi · Workshop on ns-3, 2017 · [PDF](/assets/pdf/3gpp_model.pdf)</span>
 
 * <span class="pub-title">Cell Traffic Prediction Using Joint Spatio-Temporal Information</span>
-  <span class="pub-meta"><b>C5</b> · E. Lovisotto, E. Vianello, D. Cazzaro, **M. Polese**, F. Chiariotti, D. Zucchetto, A. Zanella and M. Zorzi · MOCAST, 2017</span>
+  <span class="pub-meta"><b>C5</b> · E. Lovisotto, E. Vianello, D. Cazzaro, **M. Polese**, F. Chiariotti, D. Zucchetto, A. Zanella and M. Zorzi · MOCAST, 2017 · [PDF](/assets/pdf/prediction_mocast.pdf)</span>
 
 * <span class="pub-title">TCP in 5G mmWave Networks: Link Level Retransmissions and MP-TCP</span>
-  <span class="pub-meta"><b>C4</b> · **M. Polese**, R. Jana, M. Zorzi · IEEE INFOCOM Workshops, Atlanta, Georgia, USA, 2017</span>
+  <span class="pub-meta"><b>C4</b> · **M. Polese**, R. Jana, M. Zorzi · IEEE INFOCOM Workshops, Atlanta, Georgia, USA, 2017 · [PDF](/assets/pdf/mptcp_infocom.pdf)</span>
 
 * <span class="pub-title">Learning methods for long-term channel gain prediction in wireless networks</span>
   <span class="pub-meta"><b>C3</b> · F. Chiariotti, D. Del Testa, **M. Polese**, A. Zanella, G. M. Di Nunzio, and M. Zorzi · IEEE ICNC, 2017</span>
 
 * <span class="pub-title">Performance Comparison of Dual Connectivity and Hard Handover for LTE-5G Tight Integration</span>
-  <span class="pub-meta"><b>C2</b> · **M. Polese**, M. Mezzavilla and M. Zorzi · EAI SIMUTools, Prague, 2016</span>
+  <span class="pub-meta"><b>C2</b> · **M. Polese**, M. Mezzavilla and M. Zorzi · EAI SIMUTools, Prague, 2016 · [PDF](/assets/pdf/simutools_polese.pdf)</span>
 
 * <span class="pub-title">M2M massive access in LTE: RACH performance evaluation in a Smart City scenario</span>
   <span class="pub-meta"><b>C1</b> · **M. Polese**, M. Centenaro, A. Zanella and M. Zorzi · IEEE ICC, Kuala Lumpur, Malaysia, 2016</span>
@@ -531,12 +531,12 @@ Visit my profile on Google Scholar for the most updated list: <a href="https://s
   <span class="pub-meta"><b>B2</b> · **M. Polese**, M. Giordani, M. Mezzavilla, S. Rangan, M. Zorzi · 6G Mobile Wireless Networks, Springer International Publishing, 2021</span>
 
 * <span class="pub-title">3GPP NR: the standard for 5G cellular networks</span>
-  <span class="pub-meta"><b>B1</b> · **M. Polese**, M. Giordani, M. Zorzi · 5G Italy White eBook: from Research to Market, 2018</span>
+  <span class="pub-meta"><b>B1</b> · **M. Polese**, M. Giordani, M. Zorzi · 5G Italy White eBook: from Research to Market, 2018 · [PDF](/assets/pdf/nr-5g-italy.pdf)</span>
 
 
 ## Ph.D. Thesis
 * <span class="pub-title">[End-to-end Design and Performance Evaluation of mmWave Cellular Networks](/assets/pdf/dissertation.pdf)</span>
-  <span class="pub-meta">Ph.D. thesis · Department of Information Engineering, University of Padova, February 2020</span>
+  <span class="pub-meta">Ph.D. thesis · Department of Information Engineering, University of Padova, February 2020 · [Defense slides](/assets/pdf/phd-defense-slides.pdf)</span>
 
 
 ## Master's Thesis
