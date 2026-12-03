@@ -84,4 +84,48 @@ jekyll-mentions:
     base_url: https://github.com
 
 # Exclude list
-exclude: [README.md, Gemfile, Gemfile.lock, node_modules, gulpfile.js, package.json, _site, src, vendor, CNAME, LICENSE, Rakefile, assets/img/film-photos]
+exclude: [README.md, Gemfile, Gemfile.lock, node_modules, gulpfile.js, package.json, _site, src, vendor, CNAME, LICENSE, Rakefile, assets/img/film-photos, deadlines/CHANGES.md, polese.io-Coverage*.xlsx, _reviews]
+
+# Sitemap: list pages and the PDFs the site links to; keep unlinked files,
+# the standalone HTML pages and old CVs out of it (they stay reachable by URL)
+defaults:
+  - scope:
+      path: "assets/pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/html"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/pdf/channel.pdf"
+    values:
+      sitemap: true
+  - scope:
+      path: "assets/pdf/dissertation.pdf"
+    values:
+      sitemap: true
+  - scope:
+      path: "assets/pdf/eece-5698-syllabus.pdf"
+    values:
+      sitemap: true
+  - scope:
+      path: "assets/pdf/gesture.pdf"
+    values:
+      sitemap: true
+  - scope:
+      path: "assets/pdf/hipster.pdf"
+    values:
+      sitemap: true
+  - scope:
+      path: "assets/pdf/ns-3-osc-proposal.pdf"
+    values:
+      sitemap: true
+  - scope:
+      path: "assets/pdf/polese-cv-2026-07.pdf"
+    values:
+      sitemap: true
+  - scope:
+      path: "assets/pdf/wsn_olivotto_polese.pdf"
+    values:
+      sitemap: true
