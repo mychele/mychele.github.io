@@ -1,5 +1,8 @@
 # Deadline Updates
 
+## 2026-12-15
+- No changes. Re-checked ICDCS (Jan 6/13, no extension) and ICMLCN (Dec 30, no extension seen) on official or ComSoc pages; the SIGMETRICS page was blocked by a verification screen and the ICC 2027 site was unreachable, so those stay as they are. Searched for official calls for WoWMoM, NetSoft and EuCNC and found only trackers, past editions or the indicative mid-January note, so those entries stay as they are.
+
 ## 2026-12-08
 - No changes. Re-checked OSDI (hard deadline, no extensions), SIGMETRICS winter, ICDCS (no extension) and ICMLCN on official pages; the ICC 2027 site was unreachable. Searched for official calls for WoWMoM and NetSoft and found only trackers or nothing new, so those entries stay as they are. No new cycles announced for closed entries.
 
